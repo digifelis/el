@@ -1,0 +1,14 @@
+loss_rel 2.220446049250313e-16
+kWh_rel 2.220446049250313e-16
+short_ind 7.105427357601002e-15
+outwindow_s 0.0
+Tmax 7.105427357601002e-15
+t_derate 0.0
+Grid configurations: 11968 scenarios: 17
+Winning-vector replays: 1080 maximum absolute J difference: 8.881784197001252e-16
+aware_S 0.4 0.0
+aware_S 0.5 0.0
+aware_S 0.6 22.351999999999997
+aware_RS 0.4 0.0
+aware_RS 0.5 0.0
+aware_RS 0.6 22.351999999999997

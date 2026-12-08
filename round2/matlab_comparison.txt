@@ -1,0 +1,9 @@
+Ah_throughput: maximum absolute difference = 0.0
+I_max_A: maximum absolute difference = 0.0
+I_min_A: maximum absolute difference = 0.0
+Vcell_max: maximum absolute difference = 0.0
+Vcell_min: maximum absolute difference = 0.0
+soc_end_pct: maximum absolute difference = 0.0
+speed_RMSE_mps: maximum absolute difference = 0.0
+speed_maxerr_mps: maximum absolute difference = 0.0
+t_outside_window_s: maximum absolute difference = 0.0
